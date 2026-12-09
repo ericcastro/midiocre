@@ -14,7 +14,12 @@
     "satori": "0.33.5",
     "shell-quote": "1.11.0",
     "undici": "7.30.1",
-    "ws": "8.22.0"
+    "ws": "8.23.0",
+    "cross-spawn": "7.1.1",
+    "@typescript-eslint/typescript-estree": {
+      "minimatch": "11.0.12"
+    },
+    "terser": "5.51.3"
   },
   "scripts": {
     "dev": "WRANGLER_LOG_PATH=.wrangler/wrangler.log vinext dev",
@@ -29,9 +34,9 @@
   },
   "dependencies": {
     "lucide-react": "^1.26.0",
-    "next": "^16.4.3",
-    "react": "19.2.8",
-    "react-dom": "19.2.8",
+    "next": "16.4.5",
+    "react": "19.2.9",
+    "react-dom": "19.2.9",
     "tone": "^15.1.22"
   },
   "devDependencies": {
@@ -45,8 +50,8 @@
     "@vitejs/plugin-rsc": "0.5.26",
     "concurrently": "^10.0.4",
     "eslint": "9.39.4",
-    "eslint-config-next": "16.4.3",
-    "react-server-dom-webpack": "19.2.8",
+    "eslint-config-next": "16.4.5",
+    "react-server-dom-webpack": "19.2.9",
     "tailwindcss": "4.2.1",
     "typescript": "5.9.3",
     "vinext": "0.0.50",
